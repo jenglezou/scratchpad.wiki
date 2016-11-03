@@ -1,12 +1,10 @@
-`
-<html>
-<head>
-<title>Demo: Sending an XML Request Programatically</title>
-<HTA:APPLICATION
-  APPLICATIONNAME="Demo: Sending an XML Request Programatically"
-  ID="DemoSendingAnXMLRequestProgramatically"
-  VERSION="1.0"/>
-</head>
+    <html>
+    <head>
+    <title>Demo: Sending an XML Request Programatically</title>
+    <HTA:APPLICATION      APPLICATIONNAME="Demo: Sending an XML Request Programatically"
+      ID="DemoSendingAnXMLRequestProgramatically"
+     VERSION="1.0"/>
+    </head>
 
 <script language="VBScript">
 
@@ -74,4 +72,3 @@ End Sub
 <!--{{InsertControlsHere}}-Do not remove this line-->
 </body>
 </html>
-`
